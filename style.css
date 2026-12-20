@@ -1,0 +1,146 @@
+
+body {
+    margin: 0;
+    background-color: #151715;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+header {
+    background-color: #252925;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #b6bd98;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #b6bd98;
+}
+
+.main {
+    background: linear-gradient(120deg, #394431, #151715);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.main h1 {
+    font-size: 40px;
+}
+
+.main p {
+    color: #cccccc;
+}
+
+.button {
+    display: inline-block;
+    background-color: #a4ae89;
+    color: #151715;
+    padding: 15px 25px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #c1c9ad;
+}
+
+.catalog {
+    padding: 50px 8%;
+}
+
+h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.product {
+    background-color: #252925;
+    width: 280px;
+    padding: 20px;
+    border: 1px solid #404840;
+    border-radius: 8px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.product img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.product h3 {
+    font-size: 23px;
+}
+
+.product p {
+    color: #bbbbbb;
+    line-height: 1.5;
+}
+
+.product:hover {
+    border-color: #a4ae89;
+    transform: translateY(-5px);
+}
+
+/* О нас */
+
+.about {
+    background-color: #252925;
+    text-align: center;
+    padding: 40px 20px;
+    line-height: 1.6;
+}
+
+
+.contacts {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+
+footer {
+    background-color: #101210;
+    text-align: center;
+    padding: 20px;
+    color: #999999;
+}
+
+footer a {
+    color: #b6bd98;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: white;
+}
